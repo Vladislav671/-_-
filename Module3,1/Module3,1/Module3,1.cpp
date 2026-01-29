@@ -36,7 +36,7 @@ int main()
     else if (ColorOne == "YELLOW") {
         ColorOne;  TrafficLight::YELLOW;
     }
-    else if (ColorOne == "GREEN") {
+    else   (ColorOne == "GREEN"); {
         ColorOne; TrafficLight::GREEN;
         return 0;
         
